@@ -9,15 +9,18 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="description" content="ポイ活ログは、アンケートやポイントサイトで貯めたポイントを、アプリごと・日ごと・月ごとに記録できるAndroidアプリです。">
   <meta name="theme-color" content="#5b4bdb">
+  <link rel="canonical" href="https://poikatsulog.web.app/">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://poikatsulog.web.app/">
+  <meta property="og:site_name" content="ポイ活ログ">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="ポイ活ログ｜毎日のポイントを、もっと見える化する">
   <meta property="og:description" content="入るたびに、さっと記録。アプリごと・日ごと・月ごとに、貯めたポイントを見返せるAndroidアプリです。">
-  <meta property="og:image" content="/assets/poikatsu-log-feature-graphic.png">
+  <meta property="og:image" content="https://poikatsulog.web.app/assets/poikatsu-log-feature-graphic.png">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="500">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:image" content="/assets/poikatsu-log-feature-graphic.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://poikatsulog.web.app/assets/poikatsu-log-feature-graphic.png">
   <title>ポイ活ログ｜毎日のポイントを、もっと見える化する</title>
   <script type="application/ld+json">
   {
@@ -28,7 +31,9 @@
     "operatingSystem": "Android 8.0 以降",
     "softwareVersion": "1.1",
     "installUrl": "https://play.google.com/store/apps/details?id=com.konju.poikatsulog",
-    "image": "/assets/poikatsu-log-feature-graphic.png",
+    "image": "https://poikatsulog.web.app/assets/poikatsu-log-feature-graphic.png",
+    "url": "https://poikatsulog.web.app/",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" },
     "description": "アンケートやポイントサイトなどで得たポイントを、アプリごと・日ごと・月ごとに記録し、見返せるAndroidアプリです。",
     "featureList": [
       "ポイントをアプリごとに記録",
@@ -97,8 +102,7 @@
     .site-header { position: relative; z-index: 2; padding: 22px 0; }
     .nav { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
     .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; letter-spacing: .03em; }
-    .brand-mark { position: relative; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 13px; color: #fff; background: var(--brand); box-shadow: 0 8px 18px rgba(91, 75, 219, .27); font-size: 15px; }
-    .brand-mark::after { position: absolute; width: 18px; height: 5px; bottom: 7px; border-radius: 99px; background: var(--lime); content: ""; }
+    .brand-mark { display: block; flex: 0 0 auto; width: 38px; height: 38px; border-radius: 13px; box-shadow: 0 8px 18px rgba(233, 138, 20, .30); }
     .nav-links { display: flex; align-items: center; gap: 24px; font-size: 14px; font-weight: 700; color: #4f4c65; }
     .nav-links a { text-decoration: none; }
     .nav-links a:hover, .nav-links a:focus-visible { color: var(--brand); }
@@ -166,7 +170,8 @@
     .feature-layout { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); gap: 68px; align-items: start; }
     .feature-list { display: grid; gap: 13px; }
     .feature { display: grid; grid-template-columns: 48px 1fr; gap: 15px; padding: 20px; border-radius: 18px; background: #fff; box-shadow: 0 8px 22px rgba(74, 59, 151, .05); }
-    .feature-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 16px; background: var(--brand-pale); color: var(--brand); font-size: 21px; font-weight: 800; }
+    .feature-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 16px; background: var(--brand-pale); color: var(--brand); }
+    .feature-icon svg { width: 23px; height: 23px; }
     .feature:nth-child(2) .feature-icon { background: var(--mint); color: #238553; }
     .feature:nth-child(3) .feature-icon { background: #fff6d6; color: #aa7c00; }
     .feature h3 { margin: 1px 0 4px; font-size: 17px; }
@@ -255,7 +260,7 @@
   <a class="skip-link" href="#main">本文へ移動</a>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="/" aria-label="ポイ活ログ トップページ"><span class="brand-mark">P</span>ポイ活ログ</a>
+      <a class="brand" href="/" aria-label="ポイ活ログ トップページ"><img class="brand-mark" src="/favicon.svg" alt="" width="38" height="38" decoding="async">ポイ活ログ</a>
       <nav class="nav-links" aria-label="メインナビゲーション">
         <a href="#features">できること</a>
         <a href="#about">アプリについて</a>
@@ -271,7 +276,7 @@
         <div>
           <p class="eyebrow">POINT ACTIVITY, SIMPLIFIED</p>
           <h1 id="hero-title">ためたポイント、<br>あとで<strong>見える。</strong></h1>
-          <p class="hero-copy">アンケートやポイントサイトで得たポイントを。<strong>ポイ活ログ</strong>なら、入るたびにさっと記録して、今日・今月・これまでの積み重ねを気持ちよく見返せます。</p>
+          <p class="hero-copy">アンケートやポイントサイトで得たポイントを、<strong>ポイ活ログ</strong>なら入るたびにさっと記録して、今日・今月・これまでの積み重ねを気持ちよく見返せます。</p>
           <div class="hero-actions">
             <a class="button button-primary" href="https://play.google.com/store/apps/details?id=com.konju.poikatsulog" target="_blank" rel="noopener noreferrer">Google Playでダウンロード</a>
             <a class="button button-text" href="#features">できることを見る →</a>
@@ -316,9 +321,9 @@
           <h2 id="feature-title">ポイ活の記録を、<br>迷わず続けられる形に。</h2>
           <p class="section-lead">使うのは、ポイントが入ったときだけ。余計な設定を増やさず、記録する・見返すための機能をコンパクトにまとめました。</p>
           <div class="feature-list">
-            <article class="feature"><div class="feature-icon">＋</div><div><h3>入るたびに、すぐ追加</h3><p>記録先を選んでポイントを入力するだけ。任意でメモも残せます。</p></div></article>
-            <article class="feature"><div class="feature-icon">⌕</div><div><h3>アプリ名とアイコンを見つけやすく</h3><p>アプリを検索して登録。見つからないポイントサイトなどは手動でも追加できます。</p></div></article>
-            <article class="feature"><div class="feature-icon">◷</div><div><h3>日・月・年ごとに振り返る</h3><p>今日と今月の合計、カレンダーの日別明細、月別・年別の積み上げを確認できます。</p></div></article>
+            <article class="feature"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5v13M5.5 12h13"/></svg></div><div><h3>入るたびに、すぐ追加</h3><p>記録先を選んでポイントを入力するだけ。任意でメモも残せます。</p></div></article>
+            <article class="feature"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5l4.6 4.6"/></svg></div><div><h3>アプリ名とアイコンを見つけやすく</h3><p>アプリを検索して登録。見つからないポイントサイトなどは手動でも追加できます。</p></div></article>
+            <article class="feature"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.2" width="17" height="15.3" rx="3.2"/><path d="M8 3.2v3.8M16 3.2v3.8M3.5 10.2h17"/><circle cx="8.4" cy="14.4" r="1.15" fill="currentColor" stroke="none"/><circle cx="12" cy="14.4" r="1.15" fill="currentColor" stroke="none"/><circle cx="15.6" cy="14.4" r="1.15" fill="currentColor" stroke="none"/></svg></div><div><h3>日・月・年ごとに振り返る</h3><p>今日と今月の合計、カレンダーの日別明細、月別・年別の積み上げを確認できます。</p></div></article>
           </div>
         </div>
         <aside class="feature-quote" aria-label="ポイ活ログが大切にしていること"><span class="quote-mark">“</span><p>あとで見返したとき、<br>「こんなに貯まったんだ」と思える記録を。</p><small>アンケートポイントの記録を、毎日のポイ活に。</small></aside>
